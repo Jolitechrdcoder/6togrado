@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Contacto - Secundaria</title>
+    <style>
+        /* 1. VARIABLES: Aquí pueden cambiar los colores globales */
+        :root {
+            --color-principal: #2563eb;    /* Azul */
+            --color-secundario: #1e40af;   /* Azul oscuro */
+            --color-fondo: #f8fafc;        /* Gris muy claro */
+            --fuente-texto: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        /* 2. ESTRUCTURA: Centrado del formulario */
+        body {
+            font-family: var(--fuente-texto);
+            background-color: var(--color-fondo);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* 3. DISEÑO DE LA TARJETA */
+        .tarjeta-formulario {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #334155;
+            margin-bottom: 1.5rem;
+        }
+
+        /* 4. CAMPOS DE ENTRADA (Inputs) */
+        .grupo-campo {
+            margin-bottom: 1.2rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #475569;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.7rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            box-sizing: border-box; /* Evita que el input se salga del borde */
+            transition: 0.3s ease;
+        }
+
+        /* EFECTO FOCUS: Cuando el estudiante hace click para escribir */
+        input:focus, textarea:focus {
+            border-color: var(--color-principal);
+            outline: none;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+        }
+
+        /* 5. BOTÓN */
+        .boton-enviar {
+            width: 100%;
+            padding: 0.8rem;
+            background-color: var(--color-principal);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .boton-enviar:hover {
+            background-color: var(--color-secundario);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tarjeta-formulario">
+        <h2>Contáctanos</h2>
+        
+        <form id="miFormulario">
+            
+            <div class="grupo-campo">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+            </div>
+
+            <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+            
+        </form>
+    </div>
+
+</body>
+</html>
